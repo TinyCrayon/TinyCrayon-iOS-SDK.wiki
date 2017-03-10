@@ -1,4 +1,4 @@
-To Download the latest SDK: [TinyCrayon_v1.0.2.zip](https://www.tinycrayon.com/sdk/iOS/TinyCrayon_v2.0.0.zip)
+To Download the latest SDK: [TinyCrayon_v2.1.0.zip](https://www.tinycrayon.com/sdk/iOS/TinyCrayon_v2.1.0.zip)
 
 Version | Release Date | Notes
 ------------ | ------------- | ------------- | -------------
