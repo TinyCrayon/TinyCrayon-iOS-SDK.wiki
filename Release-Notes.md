@@ -1,7 +1,8 @@
-To Download the latest SDK: [TinyCrayon_v2.1.0.zip](https://www.tinycrayon.com/sdk/iOS/TinyCrayon_v2.1.0.zip)
+To Download the latest SDK: [TinyCrayon.zip](https://www.tinycrayon.com/sdk/iOS/TinyCrayon.zip)
 
 Version | Release Date | Notes
 ------------ | ------------- | ------------- | -------------
+2.1.1 | 03/15/2017 | Memory leak fix
 2.1.0 | 03/10/2017 | Add localization options
 2.0.0 | 03/06/2017 | Redesign user interface
 1.0.2 | 02/28/2017 | Reduce SDK size
