@@ -2,6 +2,7 @@ To Download the latest SDK: [TinyCrayon.zip](https://www.tinycrayon.com/sdk/iOS/
 
 Version | Release Date | Notes
 ------------ | ------------- | -------------
+2.1.2 | 03/27/2017 | Fix redo/undo crash bug
 2.1.1 | 03/15/2017 | Memory leak fix
 2.1.0 | 03/10/2017 | Add localization options
 2.0.0 | 03/06/2017 | Redesign user interface
