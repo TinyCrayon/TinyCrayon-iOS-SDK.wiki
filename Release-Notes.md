@@ -2,6 +2,7 @@ To Download the latest SDK: [TinyCrayon.zip](https://www.tinycrayon.com/sdk/iOS/
 
 Version | Release Date | Notes
 ------------ | ------------- | -------------
+2.2.1 | 04/04/2017 | Handle image orientation internally
 2.2.0 | 04/01/2017 | Add tips, upgrade for swift 3.1
 2.1.2 | 03/27/2017 | Fix redo/undo crash bug
 2.1.1 | 03/15/2017 | Memory leak fix
