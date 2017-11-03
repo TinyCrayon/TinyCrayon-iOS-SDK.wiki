@@ -2,7 +2,8 @@ To Download the latest SDK: [TinyCrayon.zip](https://www.tinycrayon.com/sdk/iOS/
 
 Version | Release Date | Notes | Swift Version
 ------------ | ------------- | ------------- | -------------
-3.0.0 | 09/30/2017 | Rebuild with swift 4.0 | 4.0
+3.1.0 | 11/03/2017 | Adapt for UI of iPhone X | 4.0.2
+3.0.0 | 09/30/2017 | Rebuild with swift 4.0 | 4.0.0
 2.2.2 | 05/04/2017 | Add bitcode support | 3.1
 2.2.1 | 04/04/2017 | Handle image orientation internally | 3.1
 2.2.0 | 04/01/2017 | Add tips, upgrade for swift 3.1 | 3.1
