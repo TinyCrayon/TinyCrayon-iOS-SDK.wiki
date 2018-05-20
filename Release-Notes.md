@@ -2,6 +2,7 @@ To Download the latest SDK: [TinyCrayon.zip](https://www.tinycrayon.com/sdk/iOS/
 
 Version | Release Date | Notes | Swift Version
 ------------ | ------------- | ------------- | -------------
+3.2.3 | 04/24/2018 | Fix crashes | 4.1
 3.2.2 | 04/24/2018 | Rebuild for swift 4.1 | 4.1
 3.2.1 | 03/25/2018 | Rebuild for swift 4.0.3 | 4.0.3
 3.1.1 | 11/08/2017 | Fix the objective-C issue introduced by Swift 4.0 | 4.0.2
