@@ -2,7 +2,7 @@ To Download the latest SDK: [TinyCrayon.zip](https://www.tinycrayon.com/sdk/iOS/
 
 Version | Release Date | Notes | Swift Version
 ------------ | ------------- | ------------- | -------------
-3.3.2 | 12/01/2018 | Fix UI layout problem in iPhone XR and iPhone XS
+3.3.2 | 12/01/2018 | Fix UI layout problem in iPhone XR and iPhone XS (minimum target iOS version becomes 10.0 from this release) | 4.2
 3.3.1 | 09/19/2018 | Rebuild for swift 4.2 | 4.2
 3.3.0 | 06/15/2018 | Add config for initial state | 4.1.2
 3.2.3 | 04/24/2018 | Fix crashes | 4.1
