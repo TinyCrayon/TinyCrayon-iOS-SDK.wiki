@@ -2,6 +2,7 @@ To Download the latest SDK: [TinyCrayon.zip](https://www.tinycrayon.com/sdk/iOS/
 
 Version | Release Date | Notes | Swift Version
 ------------ | ------------- | ------------- | -------------
+5.0.1 | 06/20/2019 | Remove ads
 5.0.0 | 03/31/2019 | Rebuild for swift 5.0 | 5.0
 3.3.2 | 12/01/2018 | Fix UI layout problem in iPhone XR and iPhone XS (minimum target iOS version becomes 10.0 from this release) | 4.2
 3.3.1 | 09/19/2018 | Rebuild for swift 4.2 | 4.2
